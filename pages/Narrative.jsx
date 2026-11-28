@@ -228,10 +228,51 @@ She opens her eyes, for she is unable to fade out the stories this time. She loo
 
 She looks at the salmon, decaying while still breathing, and once again, like her happy years, her chest feels lighter, and her shoulders loosen.`,
      },
+      {
+      id: 5,
+      title: 'Gary Goodman',
+      type: 'Story Bible',
+      genre: ['Dark Comedy', 'Crime Drama', 'Metafiction'],
+      excerpt: 'A darkly comic interactive crime story about an unreliable protagonist, a player who becomes his closest confidant, and a friendship that survives, or collapses under, the truth.',
+      fullText: `GARY GOODMAN
+Story Bible / Interactive Narrative Concept
+Genre: Dark Comedy, Crime Drama, Metafiction
+
+LOGLINE
+A darkly comic crime story about an ordinary, unlucky man the player is hired to protect, a friendship that grows as they get to know him, and the moment they learn what he has been hiding.
+
+PREMISE
+Presented as a cheap-looking, deliberately trashy life-and-crime simulator, the story starts with police at Gary's door and a murder investigation he needs the player to help him survive. Gary is polite, awkward, funny, and exhausted by the people around him. The player assumes he is innocent because he is the character they control.
+
+THE HOOK
+On Day 10, Gary looks directly at the camera and reveals he has known the player was there from the beginning. He starts treating them as a friend. His jokes, his frustrations, and his gratitude build a bond that feels earned.
+
+THE TWIST
+Gary is a professional hater with petty grudges and no standard anyone can meet. The murders happen during the nights the player never sees. On Day 25 the perspective switches to the investigator, and the player learns what Gary has done. The friendship that was the story's warmth becomes its conflict.
+
+STRUCTURE
+Days 1 to 24: you play Gary. Sympathy, comedy, and growing doubt.
+Days 25 to 30: you play the investigator. Reassessment and moral conflict.
+Final scene: you observe. Gary speaks directly to you.
+
+ENDINGS
+Protect Gary and he walks free, thanking you for standing by him.
+Expose him and he is arrested, telling you that you are not much of a friend.
+Both endings are reached with full knowledge of his guilt.
+
+WHY IT WORKS
+The player's attachment is the story. The reveal is meant to make them reread the whole game and ask why they trusted him.
+
+STATUS
+Concept and story bible complete. Detailed day-by-day beats and the full victim and clue chronology are in development.
+
+NOTE ON CONTENT
+Gary's prejudices and cruelty are satire. The story is about a manipulative man, not a validation of his views. Victims are written as people, not punchlines.`,
+    },
   ];
 
-  const allTypes = ['Short Story', 'Film Treatment', 'Sample Chapter', 'One-Pager', 'Character Profile'];
-  const allGenres = ['Literary Fiction', 'Coming-of-Age', 'Psychological Horror', 'Thriller', 'Science Fiction', 'Dystopian', 'Military Drama', 'Dark Comedy'];
+  const allTypes = ['Short Story', 'Film Treatment', 'Sample Chapter', 'Story Bible', 'One-Pager', 'Character Profile'];
+  const allGenres = ['Literary Fiction', 'Coming-of-Age', 'Psychological Horror', 'Thriller', 'Science Fiction', 'Dystopian', 'Military Drama', 'Dark Comedy', 'Crime Drama', 'Metafiction'];
 
   const toggleFilter = (category, value) => {
     setSelectedFilters(prev => ({
